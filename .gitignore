@@ -1,0 +1,22 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local browser state can contain authentication and session data
+.local/
+amazon_chrome_profile/
+fk_chrome_profile/
+flipkart_chrome_profile/
+hk_chrome_profile/
+
+# Notebook and editor-generated state
+.ipynb_checkpoints/
+.vscode/
+
+# Local test and build artifacts
+.pytest_cache/
+build/
+dist/
+*.egg-info/
